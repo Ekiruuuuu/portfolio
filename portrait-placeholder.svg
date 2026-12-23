@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-labelledby="title">
+  <title id="title">Illustrated portrait placeholder</title>
+  <rect width="400" height="500" fill="#303a4a"/>
+  <circle cx="326" cy="82" r="52" fill="#5a7bd2"/>
+  <path d="M56 500c10-113 62-169 144-169s134 56 144 169" fill="#354c72"/>
+  <path d="M152 339v-67h96v67l-48 54z" fill="#b87957"/>
+  <ellipse cx="200" cy="212" rx="113" ry="139" fill="#c98162"/>
+  <path d="M86 200c-5-102 44-158 123-158 74 0 117 49 109 155-19-12-34-31-45-56-50 32-112 40-187 26z" fill="#18202d"/>
+  <path d="M105 218c-21-19-34-5-28 18 5 20 18 32 34 31m184-49c21-19 34-5 28 18-5 20-18 32-34 31" fill="#c98162"/>
+  <path d="M151 209c11-8 24-8 35-1m28 0c11-7 24-7 35 1" fill="none" stroke="#18202d" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="169" cy="225" r="5" fill="#18202d"/>
+  <circle cx="231" cy="225" r="5" fill="#18202d"/>
+  <path d="M185 275c10 8 20 8 30 0" fill="none" stroke="#18202d" stroke-linecap="round" stroke-width="6"/>
+  <path d="M128 500c9-72 34-112 72-112s63 40 72 112" fill="#d9deea"/>
+  <path d="m177 390 23 30 23-30" fill="#5a7bd2"/>
+</svg>

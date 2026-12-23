@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joshua Eminit | Portfolio</title>
+  <meta name="description" content="Explore the creative work, story, and contact details of Joshua Eminit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="book.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <header class="intro">
+      <figure class="portrait">
+        <img src="ekiru.jpg" alt="Portrait of Joshua Eminit">
+        <figcaption>YOUR PORTRAIT GOES HERE</figcaption>
+      </figure>
+      <h1 class="name" aria-label="Joshua Eminit">
+        <span class="name-word" aria-hidden="true">Joshua</span>
+        <span class="name-word name-surname" aria-hidden="true">Eminit</span>
+      </h1>
+      <p class="tagline">Graphic designer, cartoonist, and nursing student building things with code.</p>
+      <nav class="sections" aria-label="Portfolio pages">
+        <a href="index.html" aria-current="page" data-book-link>Home</a>
+        <a href="work.html" data-book-link>Work</a>
+        <a href="about.html" data-book-link>About</a>
+        <a href="contact.html" data-book-link>Contact</a>
+      </nav>
+    </header>
+
+    <main class="content book-page">
+      <section class="section">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h2>Every good story starts with a page.</h2>
+        <p>Explore my design and illustration work, learn a little about my path, or get in touch. Choose a page to open.</p>
+
+        <nav class="open-pages" aria-label="Open a portfolio page">
+          <a class="open-page" href="work.html" data-book-link>
+            <span class="page-number">01</span>
+            <span class="open-page-copy">
+              <strong>Selected work</strong>
+              <small>Design, illustration, freelance, and technical projects</small>
+            </span>
+            <span class="open-label">OPEN</span>
+          </a>
+          <a class="open-page" href="about.html" data-book-link>
+            <span class="page-number">02</span>
+            <span class="open-page-copy">
+              <strong>About Joshua</strong>
+              <small>My studies, experience, and what I bring to a team</small>
+            </span>
+            <span class="open-label">OPEN</span>
+          </a>
+          <a class="open-page" href="contact.html" data-book-link>
+            <span class="page-number">03</span>
+            <span class="open-page-copy">
+              <strong>Get in touch</strong>
+              <small>Email and Instagram</small>
+            </span>
+            <span class="open-label">OPEN</span>
+          </a>
+        </nav>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>Built in plain HTML and CSS.</p>
+  </footer>
+</body>
+</html>
